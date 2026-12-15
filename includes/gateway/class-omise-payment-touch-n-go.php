@@ -79,7 +79,7 @@ class Omise_Payment_TouchNGo extends Omise_Payment_Offsite {
 	 */
 	public function get_icon() {
 		$icon = Omise_Image::get_image([
-			'file' => 'touch-n-go.png',
+			'file' => 'touch-n-go.svg',
 			'alternate_text' => $this->touch_and_go_wallet_title,
 		]);
 		return apply_filters( 'woocommerce_gateway_icon', $icon, $this->id );
