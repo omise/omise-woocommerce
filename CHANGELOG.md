@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## [v7.2.2 _(Dec 23, 2026)_](https://github.com/omise/omise-woocommerce/releases/tag/v7.2.2)
+- Update Touch 'n Go logo (PR: [#572](https://github.com/omise/omise-woocommerce/pull/572))
+
 ## [v7.2.1 _(May 14, 2026)_](https://github.com/omise/omise-woocommerce/releases/tag/v7.2.1)
 - Fix card checkout by restoring the Omise.js production CDN URL.
 - Add automated checks to prevent staging Omise endpoint URLs in release files.

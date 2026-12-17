@@ -3,7 +3,7 @@ Contributors: Omise
 Tags: omise, payment, payment gateway, woocommerce, plugin
 Requires at least: 4.3.1
 Tested up to: 7.2
-Stable tag: 7.2.1
+Stable tag: 7.2.2
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 
@@ -33,6 +33,10 @@ From there:
 3. Omise Dashboard
 
 == Changelog ==
+
+= 7.2.2 =
+
+- Update Touch 'n Go logo (PR: [#572](https://github.com/omise/omise-woocommerce/pull/572))
 
 = 7.2.1 =
 
