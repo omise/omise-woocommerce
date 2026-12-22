@@ -8,7 +8,7 @@
 
 	<p id="omise_phone_number_field" class="form-row form-row-wide" style="display: none;">
 		<span class="woocommerce-input-wrapper">
-			<input id="omise_phone_number" class="input-text" name="omise_phone_number" type="tel" autocomplete="off">
+			<input id="omise_phone_number" class="input-text" name="omise_phone_number" type="tel" autocomplete="off" aria-label="Phone Number" />
 		</span>
 	</p>
 
