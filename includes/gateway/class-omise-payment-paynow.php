@@ -132,7 +132,7 @@ class Omise_Payment_Paynow extends Omise_Payment_Offline {
 			<p>
 				<?php echo __( 'Scan the QR code to complete', 'omise' ); ?>
 			</p>
-			<p><img src="<?php echo $qrcode; ?>"/></p>
+			<p><img alt="QR Code" src="<?php echo $qrcode; ?>"/></p>
 			<?php
 		}
 	}
